@@ -242,6 +242,22 @@
     ]
   },
   {
+    "id": "k11_de06",
+    "grade": "11",
+    "title": "Đề số 6",
+    "folder": "k11_de06",
+    "duration": 90,
+    "unlockScore": 6.0,
+    "totalQuestions": 22,
+    "max_attempts": 3,
+    "hidden": false,
+    "allowed_classes": [
+      "11A",
+      "11B",
+      "11A2"
+    ]
+  },
+  {
     "id": "k12_cd01",
     "grade": "12",
     "title": "PHƯƠNG TRÌNH MẶT PHẲNG PB1",
