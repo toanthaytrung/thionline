@@ -283,6 +283,7 @@
         </div>
 
         <button type="button" class="btn-modal" id="btnVerify" onclick="checkStudentAuth()">VÀO PHÒNG THI</button>
+        <button type="button" class="btn-modal" id="btnReview" style="background: #137333; margin-top: 6px;" onclick="xemLaiBai()">📖 XEM LẠI BÀI ĐÃ LÀM (đã đạt)</button>
         <a href="index.html" class="btn-modal" style="background: transparent; color: var(--text-muted); font-size: 13px; margin-top: 4px;">Quay lại danh mục đề thi</a>
         <div class="auth-msg" id="authMsg"></div>
     </div>
@@ -1575,6 +1576,132 @@ function applyServerResult(res) {
         btnRetry.style.background = '#dadce0';
     }
     document.getElementById('btnResend').style.display = 'none';
+}
+
+
+// =====================================================================
+// XEM LẠI BÀI ĐÃ LÀM: em đã có lượt đạt thì vào xem lại bài làm + đáp án + lời giải (tối đa 10 lần)
+// =====================================================================
+function applyUnlock(res) {
+    const ex = activeExamData;
+    const k = res.answerKey, sol = res.solutions || {};
+    activeAnswerKey = { p1: {}, p2: {}, p3: {} };
+    (ex.part1 || []).forEach((q, i) => {
+        const pos = q.optOrig ? q.optOrig.indexOf(k.p1[q.originalIdx]) : -1;
+        if (pos >= 0) activeAnswerKey.p1[i + 1] = String.fromCharCode(65 + pos);
+    });
+    (ex.part2 || []).forEach((q, i) => { activeAnswerKey.p2[i + 1] = k.p2[q.originalIdx] || {}; });
+    (ex.part3 || []).forEach((q, i) => { activeAnswerKey.p3[i + 1] = k.p3[q.originalIdx] || ''; });
+    [['p1', ex.part1], ['p2', ex.part2], ['p3', ex.part3]].forEach(([p, qs]) => {
+        (qs || []).forEach((q, i) => {
+            const box = document.querySelector(`#sol_${p}_${i + 1} .sol-content`);
+            const html = sol[p] && sol[p][q.originalIdx];
+            if (box) box.innerHTML = html || 'Chưa có lời giải.';
+        });
+    });
+}
+
+function xemLaiBai() {
+    const msg = document.getElementById('authMsg');
+    const btn = document.getElementById('btnReview');
+    const cls = document.getElementById('stuClassSelect').value;
+    const phone = document.getElementById('stuPhoneInput').value.trim().replace(/['\s\.\-\+]/g, "");
+    const examId = currentExamFolder || "k12_de01";
+    msg.style.color = "var(--danger-color)";
+    if (!cls) { msg.innerText = "Em vui lòng chọn đúng Lớp của mình!"; return; }
+    if (!phone || phone.length < 9) { msg.innerText = "Vui lòng nhập đúng số điện thoại (từ 10 số)!"; return; }
+    if (!isSecureExam()) { msg.innerText = "Đề này không có chức năng xem lại. Em vào thi để xem kết quả nhé!"; return; }
+    if (!getActiveExam()) { msg.innerText = "Không tải được đề thi. Em kiểm tra mạng rồi tải lại trang (F5)."; return; }
+
+    const oldText = btn.innerText;
+    btn.disabled = true;
+    btn.innerText = "ĐANG MỞ BÀI...";
+    msg.style.color = "var(--iexam-blue)";
+    msg.innerText = "Đang kiểm tra bài đã làm...";
+    postServerRetry({ action: 'xemLai', phone: phone, studentClass: cls, examId: examId }, 2)
+        .then(res => {
+            btn.disabled = false;
+            btn.innerText = oldText;
+            if (!res || res.status !== 'OK') {
+                msg.style.color = "var(--danger-color)";
+                msg.innerText = (res && res.message) ? res.message : "Không mở được bài, em thử lại nhé!";
+                return;
+            }
+            hienBaiXemLai(res, phone, cls, examId);
+        }, () => {
+            btn.disabled = false;
+            btn.innerText = oldText;
+            msg.style.color = "var(--danger-color)";
+            msg.innerText = "Không kết nối được máy chủ. Em kiểm tra mạng rồi bấm thử lại!";
+        });
+}
+
+function hienBaiXemLai(res, phone, cls, examId) {
+    currentStudent = { phone: phone, name: res.name, stuClass: cls, attempt: res.attempt, maxAttempts: res.maxAttempts,
+                       examCode: `#${phone.slice(-4)}${res.attempt}` };
+    const shuffled = generateShuffledExam(`${phone}_${examId}_L${res.attempt}`);
+    activeExamData = shuffled.shuffledExam;
+    activeAnswerKey = null;
+    studentAnswers = { p1: {}, p2: {}, p3: {} };
+    isSubmitted = false;
+    secureToken = null;
+
+    document.getElementById('stuBadgeName').innerText = `Thí sinh: ${res.name}`;
+    document.getElementById('stuBadgeClass').innerText = `Lớp: ${cls}`;
+    document.getElementById('stuBadgeExamCode').innerText = `Mã đề: ${currentStudent.examCode}`;
+    document.getElementById('stuBadgeAttempt').innerText = `📖 XEM LẠI · lượt ${res.attempt} · lần xem ${res.views}/${res.maxViews}`;
+    document.getElementById('loginModal').style.display = 'none';
+    buildExamInterface();
+    clearInterval(timerInterval);
+    document.getElementById('timerDisplay').innerText = 'XEM LẠI';
+    const sb = document.querySelector('.btn-submit');
+    if (sb) sb.style.display = 'none';
+
+    const ex = activeExamData;
+    const bl = res.mode === 'FULL' ? (res.answers || {}) : null;
+    if (bl) {
+        // Đổi bài làm từ thứ tự GỐC của đề về thứ tự câu/phương án em đã thấy lúc thi
+        (ex.part1 || []).forEach((q, i) => {
+            const o = bl.p1 && bl.p1[q.originalIdx];
+            const pos = (o && q.optOrig) ? q.optOrig.indexOf(o) : -1;
+            if (pos >= 0) selectP1(i + 1, String.fromCharCode(65 + pos));
+        });
+        (ex.part2 || []).forEach((q, i) => {
+            const s = bl.p2 && bl.p2[q.originalIdx];
+            if (s) Object.keys(s).forEach(k => selectP2(i + 1, k, s[k]));
+        });
+        (ex.part3 || []).forEach((q, i) => {
+            const v = bl.p3 && bl.p3[q.originalIdx];
+            if (v) {
+                inputP3(i + 1, String(v));
+                const inp = document.getElementById(`inp_p3_${i + 1}`);
+                if (inp) inp.value = v;
+            }
+        });
+    }
+    isSubmitted = true;
+    document.querySelectorAll('#examContainer input[type=text]').forEach(el => { el.readOnly = true; });
+
+    if (bl) {
+        applyServerResult(res);                       // tô đúng/sai + nạp đáp án, lời giải
+        const nb = document.getElementById('solutionLockNotice');
+        nb.style.background = '#e6f4ea';
+        nb.style.color = '#137333';
+        nb.innerHTML = `📖 <b>Xem lại bài lượt ${res.attempt}</b> (${res.totalScore} điểm). Em đã dùng <b>${res.views}/${res.maxViews}</b> lần xem lại đề này.`;
+    } else {
+        applyUnlock(res);                              // lượt cũ chưa lưu bài làm: chỉ có đáp án + lời giải
+        showSolutionDetail();
+        document.querySelectorAll('.p2-key-badge.badge-fail').forEach(b => {
+            b.className = 'p2-key-badge';
+            b.innerText = b.innerText.replace('✖ (', '(').replace(/\)$/, ')');
+        });
+        alert(`Bài làm của lượt thi trước chưa được lưu nên không hiện lại được lựa chọn của em. Em xem đáp án và lời giải bên dưới nhé. (Đã dùng ${res.views}/${res.maxViews} lần xem lại)`);
+        window.scrollTo({ top: 0 });
+        return;
+    }
+    document.getElementById('btnRetryExam').style.display = 'none';
+    document.getElementById('btnResend').style.display = 'none';
+    document.getElementById('scoreModal').style.display = 'flex';
 }
 
 function closeScoreModal() {
