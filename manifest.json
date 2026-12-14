@@ -288,6 +288,21 @@
     ]
   },
   {
+    "id": "k11_de08",
+    "grade": "11",
+    "title": "Đề số 8",
+    "folder": "k11_de08",
+    "duration": 90,
+    "unlockScore": 6.5,
+    "totalQuestions": 22,
+    "max_attempts": 3,
+    "hidden": false,
+    "allowed_classes": [
+      "11A",
+      "11B"
+    ]
+  },
+  {
     "id": "k12_cd01",
     "grade": "12",
     "title": "PHƯƠNG TRÌNH MẶT PHẲNG PB1",
