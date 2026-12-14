@@ -491,5 +491,20 @@
       "12A",
       "12B"
     ]
+  },
+  {
+    "id": "k12_de13",
+    "grade": "12",
+    "title": "Đề số 13",
+    "folder": "k12_de13",
+    "duration": 90,
+    "unlockScore": 6.5,
+    "totalQuestions": 22,
+    "max_attempts": 3,
+    "hidden": false,
+    "allowed_classes": [
+      "12A",
+      "12B"
+    ]
   }
 ]
