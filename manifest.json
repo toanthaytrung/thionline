@@ -545,11 +545,13 @@
     "duration": 90,
     "unlockScore": 6.5,
     "totalQuestions": 22,
-    "max_attempts": 5,
+    "max_attempts": 3,
     "hidden": false,
     "allowed_classes": [
       "12A",
-      "12B"
+      "12B",
+      "12A4",
+      "12A6"
     ]
   }
 ]
