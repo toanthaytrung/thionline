@@ -2,227 +2,227 @@ window.EXAM_DATA = {
  "part1": [
   {
    "id": 1,
-   "content": "Hàm số \\(y=-x^{3}+3x^{2}+2\\) đồng biến trên khoảng nào trong các khoảng sau?",
+   "content": "Cho hàm số \\(y=f\\left( x \\right)\\) có bảng biến thiên như sau:<br><img class=\"fig\" src=\"k12_de01/img/image113.png\" alt=\"Hình vẽ\"><br>Hàm số đã cho đồng biến trên khoảng nào dưới đây?",
    "solution": "",
    "options": [
-    "\\(\\left( -\\infty ;0 \\right)\\)",
-    "\\(\\left( 2;+\\infty \\right)\\)",
-    "\\(\\left( -1;1 \\right)\\)",
-    "\\(\\left( 0;2 \\right)\\)"
+    "(−∞; −5)",
+    "(−5; 1)",
+    "(1; +∞)",
+    "(−2; 1)"
    ]
   },
   {
    "id": 2,
-   "content": "Cho hàm số \\(f\\left( x \\right)\\) có đạo hàm liên tục trên đoạn \\(\\left[ -1;1 \\right]\\). Biết \\(f\\left( -1 \\right)=1,f\\left( 1 \\right)=-1\\). Giá trị của tích phân \\(\\int_{-1}^{1} f'\\left( x \\right)dx\\) bằng",
+   "content": "Cho hàm số f(x) liên tục trên đoạn [−1;5] và có đồ thị như hình vẽ dưới đây<br><img class=\"fig\" src=\"k12_de01/img/image3.png\" alt=\"Hình vẽ\"><br>Tổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số \\(f\\left( x \\right)\\) trên đoạn \\(\\left[ 0;5 \\right]\\) bằng",
    "solution": "",
    "options": [
-    "0",
+    "1",
+    "4",
     "2",
-    "−2",
-    "1"
+    "\\(-1\\)"
    ]
   },
   {
    "id": 3,
-   "content": "Cho hình chóp \\(S.ABCD\\) có đáy là hình bình hành. Đẳng thức nào sau đây <b>Sai</b>?<br><img class=\"fig\" src=\"k12_de01/img/image14.png\" alt=\"Hình vẽ\">",
+   "content": "Cho hàm số \\(y=f\\left( x \\right)\\) có bảng biến thiên như sau:<br><img class=\"fig\" src=\"k12_de01/img/image7.png\" alt=\"Hình vẽ\"><br>Đường tiệm cận ngang của đồ thị hàm số đã cho có phương trình là",
    "solution": "",
    "options": [
-    "\\(\\overrightarrow{SA}+\\overrightarrow{SB}=\\overrightarrow{SC}+\\overrightarrow{SD}\\)",
-    "\\(\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}\\)",
-    "\\(\\overrightarrow{AB}-\\overrightarrow{AD}=\\overrightarrow{DB}\\)",
-    "\\(\\overrightarrow{SA}+\\overrightarrow{SC}=\\overrightarrow{SB}+\\overrightarrow{SD}\\)"
+    "\\(x=3\\)",
+    "\\(y=2\\)",
+    "\\(x=1\\)",
+    "\\(y=-1\\)"
    ]
   },
   {
    "id": 4,
-   "content": "Trong không gian với hệ tọa độ \\(Oxyz,\\) cho hai điểm \\(A\\left( 2;2;3 \\right),B\\left( 0;-4;1 \\right)\\). Tọa độ trung điểm của đoạn thẳng \\(AB\\) là",
+   "content": "Đồ thị hàm số \\(y=\\dfrac{\\left( x-2 \\right)\\left( 2x^{2}-x+3 \\right)}{\\left( x-2 \\right)\\left( x+1 \\right)}\\) có tất cả bao nhiêu đường tiệm cận?",
    "solution": "",
    "options": [
-    "\\(\\left( -1;-3;-1 \\right)\\)",
-    "\\(\\left( 1;-1;2 \\right)\\)",
-    "\\(\\left( 2;-2;4 \\right)\\)",
-    "\\(\\left( -2;-6;-2 \\right)\\)"
+    "1",
+    "2",
+    "3",
+    "0"
    ]
   },
   {
    "id": 5,
-   "content": "Trong không gian với hệ tọa độ \\(Oxyz,\\) cho hai vectơ \\(\\overrightarrow{a}\\left( 1;2;3 \\right),\\overrightarrow{b}\\left( 0;-1;1 \\right)\\). Độ dài của vectơ \\(2\\overrightarrow{a}-\\overrightarrow{b}\\) bằng",
+   "content": "Trong không gian \\(Oxyz\\), cho hình hộp chữ nhật \\(OABC.O'A'B'C'\\). Biết \\(A,C,O'\\) lần lượt nằm trên các tia \\(Ox,Oy,Oz\\) và \\(OA=3\\), \\(OC=4\\), \\(OO'=5\\) (tham khảo hình vẽ). Tọa độ của điểm \\(B'\\) là<br><img class=\"fig\" src=\"k12_de01/img/image21.png\" alt=\"Hình vẽ\">",
    "solution": "",
    "options": [
-    "54",
-    "\\(\\sqrt{54}\\)",
-    "62",
-    "\\(\\sqrt{62}\\)"
+    "\\(\\left( 3;4;0 \\right)\\)",
+    "\\(\\left( 5;4;3 \\right)\\)",
+    "\\(\\left( 3;4;5 \\right)\\)",
+    "\\(\\left( 4;3;5 \\right)\\)"
    ]
   },
   {
    "id": 6,
-   "content": "Cho cấp số cộng \\(\\left( u_{n} \\right)\\) có \\(u_{1}=1,u_{2}=-2\\). Số hạng thứ 5 của cấp số cộng là",
+   "content": "Trong không gian \\(Oxyz\\), hình chiếu vuông góc của điểm \\(A\\left( 1;2;5 \\right)\\) lên trục \\(Ox\\) có tọa độ là",
    "solution": "",
    "options": [
-    "−9",
-    "−7",
-    "−14",
-    "−11"
+    "\\(\\left( 0;2;0 \\right)\\)",
+    "\\(\\left( 1;0;0 \\right)\\)",
+    "\\(\\left( 0;2;5 \\right)\\)",
+    "\\(\\left( 0;0;5 \\right)\\)"
    ]
   },
   {
    "id": 7,
-   "content": "Cho hàm số \\(y=f\\left( x \\right)\\) liên tục trên \\(\\left[ -2;2 \\right]\\). Biết \\(F\\left( x \\right)\\) là một nguyên hàm của \\(f\\left( x \\right)\\) và \\(F\\left( 2 \\right)-F\\left( -2 \\right)=5\\). Giá trị của tích phân \\(\\int_{-2}^{2} \\left[ f\\left( x \\right)-2x+1 \\right]dx\\) bằng",
+   "content": "Cho tứ diện đều \\(ABCD\\) có cạnh bằng \\(a\\). Tích vô hướng \\(\\overrightarrow{AB}\\cdot \\overrightarrow{AC}\\) bằng",
    "solution": "",
    "options": [
-    "7",
-    "9",
-    "1",
-    "−1"
+    "\\(\\dfrac{3a^{2}}{2}\\)",
+    "\\(\\dfrac{a^{2}}{2}\\)",
+    "\\(-\\dfrac{3a^{2}}{2}\\)",
+    "\\(-\\dfrac{a^{2}}{2}\\)"
    ]
   },
   {
    "id": 8,
-   "content": "Đường cong trong hình vẽ là đồ thị của hàm số nào trong các hàm số dưới đây?<br><img class=\"fig\" src=\"k12_de01/img/image49.png\" alt=\"Hình vẽ\">",
+   "content": "Trong không gian \\(Oxyz\\), cho hai vectơ \\(\\overrightarrow{a}=\\left( 5;3;-2 \\right)\\) và \\(\\overrightarrow{b}=\\left( m;-1;m+3 \\right)\\). Giá trị của \\(m\\) để hai vectơ \\(\\overrightarrow{a},\\overrightarrow{b}\\) vuông góc là",
    "solution": "",
    "options": [
-    "\\(y=\\dfrac{x^{2}-2x}{x-1}\\)",
-    "\\(y=\\dfrac{x^{2}+2x}{x-1}\\)",
-    "\\(y=\\dfrac{-x^{2}+2x}{x-1}\\)",
-    "\\(y=\\dfrac{x+2}{x-1}\\)"
+    "\\(-3\\)",
+    "\\(1\\)",
+    "\\(3\\)",
+    "\\(9\\)"
    ]
   },
   {
    "id": 9,
-   "content": "Nguyên hàm của hàm số \\(f(x)=2^{x}\\) là",
+   "content": "Số đặc trưng nào sau đây không dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm?",
    "solution": "",
    "options": [
-    "\\(2^{x}+C\\)",
-    "\\(\\dfrac{2^{x+1}}{x+1}+C\\)",
-    "\\(2^{x}.\\ln 2+C\\)",
-    "\\(\\dfrac{2^{x}}{\\ln 2}+C\\)"
+    "Khoảng biến thiên",
+    "Phương sai",
+    "Số trung bình",
+    "Độ lệch chuẩn"
    ]
   },
   {
    "id": 10,
-   "content": "Phương trình đường tiệm cận ngang của đồ thị hàm số \\(y=\\dfrac{-x+2}{x-1}\\) là",
+   "content": "Thời gian (phút) truy cập Internet mỗi buổi tối của một số học sinh được cho ở bảng sau:<br><table class=\"tbl\"><tr><td><b>Thời gian (phút)</b></td><td>\\(\\left[ 9{,}5;12{,}5 \\right)\\)</td><td>\\(\\left[ 12{,}5;15{,}5 \\right)\\)</td><td>\\(\\left[ 15{,}5;18{,}5 \\right)\\)</td><td>\\(\\left[ 18{,}5;21{,}5 \\right)\\)</td><td>\\(\\left[ 21{,}5;24{,}5 \\right)\\)</td></tr><tr><td><b>Số học sinh</b></td><td>4</td><td>12</td><td>14</td><td>23</td><td>3</td></tr></table><br>Nhóm chứa tứ phân vị thứ ba của mẫu số liệu ghép nhóm trên là",
    "solution": "",
    "options": [
-    "\\(y=-1\\)",
-    "\\(x=1\\)",
-    "\\(y=1\\)",
-    "\\(x=-1\\)"
+    "\\(\\left[ 9{,}5;12{,}5 \\right)\\)",
+    "\\(\\left[ 12{,}5;15{,}5 \\right)\\)",
+    "\\(\\left[ 15{,}5;18{,}5 \\right)\\)",
+    "\\(\\left[ 18{,}5;21{,}5 \\right)\\)"
    ]
   },
   {
    "id": 11,
-   "content": "Cho hình chóp tứ giác \\(SABCD\\) có \\(SA\\) vuông góc với mặt phẳng đáy. Góc giữa đường thẳng \\(SB\\) với mặt phẳng \\((ABCD)\\) là<br><img class=\"fig\" src=\"k12_de01/img/image74.png\" alt=\"Hình vẽ\">",
+   "content": "Điểm kiểm tra của hai tổ, mỗi tổ 20 học sinh, được ghép thành ba nhóm [4; 6), [6; 8), [8; 10). Tần số tương ứng của tổ 1 là 2, 16, 2 và của tổ 2 là 8, 4, 8. Khẳng định nào sau đây đúng đối với hai mẫu số liệu ghép nhóm này?",
    "solution": "",
    "options": [
-    "\\(\\widehat{SAB}\\)",
-    "\\(\\widehat{ASB}\\)",
-    "\\(\\widehat{DBA}\\)",
-    "\\(\\widehat{SBA}\\)"
+    "Hai mẫu có cùng số trung bình, độ lệch chuẩn của tổ 1 nhỏ hơn tổ 2",
+    "Hai mẫu có cùng số trung bình và cùng độ lệch chuẩn",
+    "Hai mẫu có cùng số trung bình, độ lệch chuẩn của tổ 1 lớn hơn tổ 2",
+    "Số trung bình của tổ 1 lớn hơn số trung bình của tổ 2"
    ]
   },
   {
    "id": 12,
-   "content": "Nghiệm của phương trình \\(\\sin \\left( x+\\dfrac{\\pi}{3} \\right)=-\\dfrac{1}{2}\\) là",
+   "content": "Mẫu số liệu ghép nhóm về chiều cao (cm) của 500 học sinh có độ lệch chuẩn xấp xỉ \\(3{,}85\\) cm. Nếu cộng thêm 2 cm vào chiều cao của mỗi học sinh và tăng mỗi đầu mút của các nhóm tương ứng thêm 2 cm thì độ lệch chuẩn của mẫu số liệu ghép nhóm mới xấp xỉ bằng",
    "solution": "",
    "options": [
-    "\\(\\left[ \\begin{array}{l}x=-\\dfrac{\\pi}{2}+k\\pi \\\\ x=\\dfrac{5\\pi}{6}+k\\pi \\end{array} \\right.,k\\in \\mathbb{Z}\\)",
-    "\\(\\left[ \\begin{array}{l}x=-\\dfrac{\\pi}{6}+k2\\pi \\\\ x=\\dfrac{\\pi}{2}+k2\\pi \\end{array} \\right.,k\\in \\mathbb{Z}\\)",
-    "\\(\\left[ \\begin{array}{l}x=-\\dfrac{\\pi}{2}+k2\\pi \\\\ x=\\dfrac{5\\pi}{6}+k2\\pi \\end{array} \\right.,k\\in \\mathbb{Z}\\)",
-    "\\(\\left[ \\begin{array}{l}x=-\\dfrac{\\pi}{6}+k\\pi \\\\ x=\\dfrac{\\pi}{2}+k\\pi \\end{array} \\right.,k\\in \\mathbb{Z}\\)"
+    "5,85 cm",
+    "1,85 cm",
+    "7,70 cm",
+    "3,85 cm"
    ]
   }
  ],
  "part2": [
   {
    "id": 1,
-   "content": "Cho hàm số \\(f\\left( x \\right)=\\log _{3}\\left( 2x-3 \\right)\\).",
+   "content": "Cho hàm số \\(y=\\dfrac{3x+2}{x+2}\\) có đồ thị \\(\\left( C \\right)\\).",
    "solution": "",
    "items": [
     {
      "key": "a",
-     "text": "Tập xác định của hàm số là \\(\\left[ \\dfrac{3}{2};+\\infty \\right)\\)."
+     "text": "Tập xác định của hàm số là \\(D=\\mathbb{R}\\backslash \\left\\{ -2 \\right\\}\\)."
     },
     {
      "key": "b",
-     "text": "\\(f'\\left( x \\right)=\\dfrac{2}{\\left( 2x-3 \\right)\\ln 3},\\forall x\\in \\left( \\dfrac{3}{2};+\\infty \\right)\\)."
+     "text": "Hàm số không có cực trị."
     },
     {
      "key": "c",
-     "text": "Phương trình \\(f\\left( x \\right)=\\log _{3}\\left( x^{2}-x-1 \\right)\\) có hai nghiệm phân biệt."
+     "text": "Tâm đối xứng của đồ thị \\(\\left( C \\right)\\) là điểm \\(I\\left( -2;-3 \\right)\\)."
     },
     {
      "key": "d",
-     "text": "Gọi \\(S\\) là tập hợp tất cả các nghiệm nguyên của bất phương trình \\(f\\left( x \\right)\\le 4\\). Tổng tất cả các phần tử của \\(S\\) bằng 903."
+     "text": "Giá trị nhỏ nhất của tổng khoảng cách từ một điểm bất kì thuộc đồ thị \\(\\left( C \\right)\\) đến hai đường tiệm cận của đồ thị bằng 4."
     }
    ]
   },
   {
    "id": 2,
-   "content": "Cho hàm số \\(y=\\dfrac{ax^{2}+bx+c}{x+d}\\) có đồ thị như hình vẽ dưới đây. Biết rằng điểm \\(O\\left( 0;0 \\right)\\) là điểm cực đại của đồ thị hàm số.<br><img class=\"fig\" src=\"k12_de01/img/image110.png\" alt=\"Hình vẽ\">",
+   "content": "Hai chiếc khinh khí cầu bay lên từ cùng một địa điểm. Tại một thời điểm, chiếc thứ nhất nằm cách điểm xuất phát 4 km về phía tây và 3 km về phía nam, đồng thời cách mặt đất 1,5 km; chiếc thứ hai nằm cách điểm xuất phát 2 km về phía đông và 5 km về phía bắc, đồng thời cách mặt đất 2 km. Chọn hệ trục \\(Oxyz\\) với gốc \\(O\\) đặt tại điểm xuất phát, mặt phẳng \\(\\left( Oxy \\right)\\) trùng với mặt đất, trục \\(Ox\\) hướng về phía tây, trục \\(Oy\\) hướng về phía nam và trục \\(Oz\\) hướng thẳng đứng lên trời, đơn vị trên mỗi trục là kilômét. Gọi \\(A,B\\) lần lượt là vị trí của hai khinh khí cầu tại thời điểm đó.",
    "solution": "",
    "items": [
     {
      "key": "a",
-     "text": "Phương trình đường tiệm cận xiên của đồ thị hàm số là \\(y=x+1\\)."
+     "text": "Điểm đối xứng của \\(A\\) qua mặt phẳng \\(\\left( Oxy \\right)\\) có tọa độ \\(\\left( 4;3;-1{,}5 \\right)\\)."
     },
     {
      "key": "b",
-     "text": "Điểm cực tiểu của đồ thị hàm số là \\(T\\left( 2;4 \\right)\\)."
+     "text": "Khoảng cách từ khinh khí cầu thứ hai đến mặt đất là 1,5 km."
     },
     {
      "key": "c",
-     "text": "Hàm số đồng biến trên \\(\\left( 1;+\\infty \\right)\\)."
+     "text": "Đoạn thẳng \\(AB\\) không cắt mặt phẳng \\(\\left( Oxy \\right)\\)."
     },
     {
      "key": "d",
-     "text": "Gọi \\(A,B\\) là hai điểm di động trên đồ thị hàm số sao cho các tiếp tuyến của đồ thị hàm số tại \\(A\\) và \\(B\\) luôn song song với nhau. Khi khoảng cách từ điểm \\(M\\left( 4;1 \\right)\\) đến đường thẳng \\(AB\\) lớn nhất thì độ dài đoạn thẳng \\(AB\\) bằng \\(2\\sqrt{5}\\)."
+     "text": "Giá trị lớn nhất của \\(\\left| MA-MB \\right|\\) khi điểm \\(M\\) thuộc mặt đất bằng \\(\\dfrac{\\sqrt{401}}{2}\\) km."
     }
    ]
   },
   {
    "id": 3,
-   "content": "Cho hình lăng trụ \\(ABC.A'B'C'\\) có tất cả các cạnh bằng \\(a\\), \\(\\widehat{A'AB}=120^{\\text{o}},\\widehat{A'AC}=60^{\\text{o}}\\). Gọi \\(M\\) là trung điểm của \\(BC\\); \\(N\\) là điểm thỏa mãn \\(\\overrightarrow{BN}=\\dfrac{2}{3}\\overrightarrow{BB'}\\).<br><img class=\"fig\" src=\"k12_de01/img/image173.png\" alt=\"Hình vẽ\">",
+   "content": "Cho hình lập phương \\(ABCD.A'B'C'D'\\) có cạnh bằng \\(a\\). Gọi \\(G\\) là trọng tâm tam giác \\(BCD\\) (tham khảo hình vẽ).<br><img class=\"fig\" src=\"k12_de01/img/image71.png\" alt=\"Hình vẽ\">",
    "solution": "",
    "items": [
     {
      "key": "a",
-     "text": "Giả sử \\(\\overrightarrow{A'M}=x.\\overrightarrow{AB}+y.\\overrightarrow{AC}+z.\\overrightarrow{AA'}\\) thì \\(x+y=z\\)."
+     "text": "\\(\\overrightarrow{BG}=\\dfrac{1}{3}\\left( \\overrightarrow{BC}+\\overrightarrow{BD} \\right)\\)."
     },
     {
      "key": "b",
-     "text": "\\(\\overrightarrow{NB}=-2\\overrightarrow{NB'}\\)."
+     "text": "\\(\\overrightarrow{AB}\\cdot \\overrightarrow{AA'}=0\\)."
     },
     {
      "key": "c",
-     "text": "\\(\\overrightarrow{AB}+\\overrightarrow{CC'}=\\overrightarrow{AB'}\\)."
+     "text": "\\(\\left| \\overrightarrow{BC}-\\overrightarrow{BB'} \\right|=a\\sqrt{3}\\)."
     },
     {
      "key": "d",
-     "text": "\\(\\overrightarrow{A'M}.\\overrightarrow{C'N}=\\dfrac{4a^{2}}{3}\\)."
+     "text": "\\(A'G=\\dfrac{a\\sqrt{17}}{3}\\)."
     }
    ]
   },
   {
    "id": 4,
-   "content": "Cho Một vật đang đứng yên thì bắt đầu chuyển động nhanh dần đều trong khoảng 10 giây với gia tốc là \\(a\\left( \\text{m}/\\text{s}^{2} \\right),a&gt;0\\). Biết rằng quãng đường vật đi được sau 5 giây kể từ khi bắt đầu chuyển động là \\(25\\text{m}\\).",
+   "content": "Kết quả điều tra về số giờ làm thêm trong một tuần của một nhóm sinh viên được thể hiện ở biểu đồ sau:<br><img class=\"fig\" src=\"k12_de01/img/image76.png\" alt=\"Hình vẽ\">",
    "solution": "",
    "items": [
     {
      "key": "a",
-     "text": "Vận tốc của vật tại thời điểm \\(t=5\\left( \\text{s} \\right)\\) là \\(10\\left( \\text{m}/\\text{s} \\right)\\)."
+     "text": "Cỡ mẫu của mẫu số liệu là 100."
     },
     {
      "key": "b",
-     "text": "Vận tốc tức thời của vật là \\(v\\left( t \\right)=at\\left( \\text{m}/\\text{s} \\right)\\)."
+     "text": "Khoảng biến thiên của mẫu số liệu ghép nhóm nhỏ hơn khoảng biến thiên của mẫu số liệu gốc."
     },
     {
      "key": "c",
-     "text": "\\(a=2\\)."
+     "text": "Tứ phân vị thứ ba \\(Q_{3}\\) cho biết có khoảng 25% số liệu không nhỏ hơn \\(Q_{3}\\) (theo mẫu số liệu ghép nhóm)."
     },
     {
      "key": "d",
-     "text": "Quãng đường vật đi được sau \\(10\\) giây kể từ khi bắt đầu chuyển động là \\(50\\text{m}\\)."
+     "text": "Nếu tần số của mỗi nhóm đều tăng gấp 3 lần, giữ nguyên các khoảng ghép nhóm, thì khoảng tứ phân vị của mẫu số liệu ghép nhóm cũng tăng gấp 3 lần."
     }
    ]
   }
@@ -230,39 +230,39 @@ window.EXAM_DATA = {
  "part3": [
   {
    "id": 1,
-   "content": "Một người dùng ba loại nguyên liệu \\(A,B,C\\) để sản xuất ra hai loại sản phẩm \\(P\\) và \\(Q\\). Để sản xuất \\(1\\ kg\\) mỗi loại sản phẩm \\(P\\) hoặc \\(Q\\) phải dùng một số kilôgam nguyên liệu khác nhau. Tổng số kilôgam nguyên liệu mỗi loại mà người đó có và số kilôgam từng loại nguyên liệu cần thiết để sản xuất ra 1 kg sản phẩm mỗi loại được cho trong bảng sau:<br><img class=\"fig\" src=\"k12_de01/img/image214.png\" alt=\"Hình vẽ\"><br>Biết \\(1\\ kg\\) sản phẩm \\(P\\) có lợi nhuận 3 triệu đồng và \\(1\\ kg\\) sản phẩm \\(Q\\) có lợi nhuận 5 triệu đồng. Người đó đã lập được phương án sản xuất hai loại sản phẩm trên sao cho có lãi cao nhất. Hỏi lãi cao nhất bằng bao nhiêu triệu đồng?",
+   "content": "Một phần đường ray tàu lượn siêu tốc có dạng đồ thị hàm số bậc ba \\(f\\left( x \\right)=ax^{3}+bx^{2}+cx+d\\).<br>Trục \\(Ox\\) biểu thị vị trí theo phương ngang (tính bằng mét), trục \\(Oy\\) biểu thị độ cao của đường ray so với mốc độ cao đã chọn (tính bằng mét). Chiều cao lúc xuất phát là 50 m. Tàu xuống dưới trục \\(Ox\\) lần thứ nhất từ vị trí \\(x=20\\) m, tàu lên trên trục \\(Ox\\) ở vị trí \\(x=50\\) m và sau đó đi xuống, dừng lại tại vị trí \\(x=100\\) trên trục \\(Ox\\) (tham khảo hình vẽ).<br><img class=\"fig\" src=\"k12_de01/img/image82.png\" alt=\"Hình vẽ\"><br>Kể từ vị trí \\(x=20\\) m đến khi dừng lại, độ cao lớn nhất của đường ray là bao nhiêu mét?",
    "solution": ""
   },
   {
    "id": 2,
-   "content": "Gọi \\(S\\) là tập hợp tất cả các giá trị của \\(a\\) thuộc \\(\\left[ \\pi ;10\\pi \\right]\\) sao cho \\(\\int_{0}^{a} \\cos xdx=\\dfrac{1}{2}\\). Số phần tử của \\(S\\) là bao nhiêu?",
+   "content": "Một thanh đỡ thẳng trong công trình đi qua hai điểm cố định \\(A\\) và \\(B\\) rồi được kéo dài về phía dưới để neo vào nền đất tại điểm \\(C\\) (tham khảo hình vẽ). Chọn hệ tọa độ \\(Oxyz\\) với mặt phẳng \\(\\left( Oxy \\right)\\) trùng với nền đất, đơn vị trên mỗi trục là mét. Người ta xác định được tọa độ \\(A\\left( 0;-3;5 \\right)\\) và \\(B\\left( 2;0;4 \\right)\\).Tính chiều dài đoạn thanh đỡ từ \\(B\\) đến điểm neo \\(C\\) (làm tròn kết quả đến hàng đơn vị).<br><img class=\"fig\" src=\"k12_de01/img/image89.png\" alt=\"Hình vẽ\">",
    "solution": ""
   },
   {
    "id": 3,
-   "content": "Cho tứ diện \\(ABCD\\) có \\(AB=4,AC=AD=CD=2\\sqrt{3},BC=BD=\\sqrt{7}\\). Tính khoảng cách giữa hai đường thẳng \\(AB\\) và \\(CD\\) (Làm tròn kết quả đến hàng phần trăm).",
+   "content": "Bảng số liệu sau đây thống kê cân nặng của một lớp gồm 40 học sinh (đơn vị: kg).<br><table class=\"tbl\"><tr><td><b>Cân nặng (kg)</b></td><td>\\(\\left[ 35;40 \\right)\\)</td><td>\\(\\left[ 40;45 \\right)\\)</td><td>\\(\\left[ 45;50 \\right)\\)</td><td>\\(\\left[ 50;55 \\right)\\)</td><td>\\(\\left[ 55;60 \\right)\\)</td></tr><tr><td><b>Số học sinh</b></td><td>3</td><td>10</td><td>15</td><td>10</td><td>2</td></tr></table><br>Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên bằng bao nhiêu (làm tròn đến hàng phần mười)?",
    "solution": ""
   },
   {
    "id": 4,
-   "content": "Trong mặt phẳng tọa độ \\(Oxy,\\) cho đường tròn \\(\\left( C \\right)\\) tâm \\(O\\), bán kính bằng \\(1\\). Gọi \\(T\\) là tập hợp tất cả các điểm \\(M\\left( x;y \\right)\\), trong đó \\(x,y\\in \\mathbb{Z}\\), sao cho từ \\(M\\) kẻ được \\(2\\) tiếp tuyến \\(MA\\), \\(MB\\) đến \\(\\left( C \\right)\\) (\\(A\\), \\(B\\) là các tiếp điểm) thỏa mãn \\(\\widehat{AMB}\\ge 60^{\\circ}\\). Chọn ngẫu nhiên \\(2\\) điểm trong \\(T\\). Biết xác suất để đường thẳng đi qua \\(2\\) điểm được chọn song song với trục \\(Ox\\) bằng \\(\\dfrac{1}{a}\\). Tính \\(a^{2}\\).",
+   "content": "Theo dõi thời gian đi từ nhà đến trường của bạn Bình trong 35 ngày, ta có bảng số liệu sau (đơn vị: phút):<br><table class=\"tbl\"><tr><td><b>Thời gian (phút)</b></td><td>\\(\\left[ 19;21 \\right)\\)</td><td>\\(\\left[ 21;23 \\right)\\)</td><td>\\(\\left[ 23;25 \\right)\\)</td><td>\\(\\left[ 25;27 \\right)\\)</td><td>\\(\\left[ 27;29 \\right]\\)</td></tr><tr><td><b>Số ngày</b></td><td>5</td><td>4</td><td>10</td><td>7</td><td>9</td></tr></table><br>Tính phương sai của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần mười).",
    "solution": ""
   },
   {
    "id": 5,
-   "content": "Một bể bơi hình bán nguyệt có đường kính là \\(AB=100\\text{m}\\). Một người muốn bơi từ vị trí \\(A\\) đến vị trí \\(C\\) theo phương thẳng rồi lên bờ đi bộ từ \\(C\\) đến \\(B\\). Biết rằng vận tốc bơi là \\(5\\text{km}/\\text{h}\\) và vận tốc đi bộ là \\(6\\text{km}/\\text{h}\\). Hỏi thời gian tối đa để người đó hoàn thành lộ trình như trên là bao nhiêu phút? (Làm tròn kết quả đến hàng phần trăm).<br><img class=\"fig\" src=\"k12_de01/img/image312.png\" alt=\"Hình vẽ\">",
+   "content": "Trong không gian \\(Oxyz\\), cho hình chóp \\(S.ABCD\\) có đáy \\(ABCD\\) là hình chữ nhật, điểm \\(A\\) trùng với gốc tọa độ \\(O\\), các điểm \\(B,D,S\\) lần lượt thuộc các tia \\(Ox,Oy,Oz\\) như hình vẽ. Biết \\(AB=2,\\)\\(AD=4\\) và \\(SA=6\\). Gọi \\(M\\) là trung điểm của cạnh \\(SC\\).<br><img class=\"fig\" src=\"k12_de01/img/image106_w49.png\" alt=\"Hình vẽ\"><br>Tính độ dài đoạn thẳng \\(AM\\).<br>Làm tròn kết quả đến hàng phần trăm.",
    "solution": ""
   },
   {
    "id": 6,
-   "content": "Một cái lều có dạng hình chóp tứ giác đều, cạnh đáy bằng \\(8 \\text{m}\\) và chiều cao là \\(3 \\text{m}.\\) Cửa vào lều là hình thang \\(EFGH\\) trong đó \\(AE=FB\\) và \\(EF=4 \\text{m}.\\) Gọi \\(G,H\\) lần lượt là trung điểm của \\(SE\\) và \\(SF.\\) Một nguồn sáng đặt cách đỉnh \\(S\\) một mét ở phía dưới. Ánh sáng chiếu ra ngoài qua cửa tạo thành một vùng được chiếu sáng \\(EFG'H'.\\) Diện tích vùng được chiếu sáng là bao nhiêu \\(\\text{m}^{2}\\) (Làm tròn kết quả đến hàng đơn vị)?<br><img class=\"fig\" src=\"k12_de01/img/image340.png\" alt=\"Hình vẽ\">",
+   "content": "Trong không gian \\(Oxyz\\), cho hình chóp \\(S.ABCD\\) có đáy \\(ABCD\\) là hình chữ nhật, điểm \\(A\\) trùng với gốc tọa độ \\(O\\), các điểm \\(B,D,S\\) lần lượt thuộc các tia \\(Ox,Oy,Oz\\) như hình vẽ. Biết \\(AB=2,\\)\\(AD=4\\) và \\(SA=6\\). Gọi \\(M\\) là trung điểm của cạnh \\(SC\\).<br><img class=\"fig\" src=\"k12_de01/img/image106_w139.png\" alt=\"Hình vẽ\"><br>Gọi \\(N\\) là điểm thuộc cạnh \\(SD\\) (\\(N\\ne D\\)). Tìm tỉ số \\(\\dfrac{SN}{ND}\\) để góc giữa hai đường thẳng \\(BN\\) và \\(AM\\) nhỏ nhất.<br>Làm tròn kết quả đến hàng phần trăm.",
    "solution": ""
   }
  ],
  "title": "ĐỀ THI TOÁN KHỐI 12 - SỐ 1",
  "subtitle": "Chương trình GDPT 2018 - Thời gian: 90 phút",
  "durationMinutes": 90,
- "unlockSolutionScore": 6.5,
+ "unlockSolutionScore": 7.0,
  "formatVersion": 2,
  "secure": true
 };
