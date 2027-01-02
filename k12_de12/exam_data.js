@@ -2,227 +2,227 @@ window.EXAM_DATA = {
  "part1": [
   {
    "id": 1,
-   "content": "Đường thẳng đi qua điểm \\(M\\left( 2;-1;0 \\right)\\) và có vectơ chỉ phương \\(\\vec{u}=\\left( 3;1;-2 \\right)\\) có phương trình tham số là",
+   "content": "Biến đổi tổng \\(\\cos 3x+\\cos x\\) thành tích ta được",
    "solution": "",
    "options": [
-    "\\(\\left\\{ \\begin{array}{c}x=2+3t\\\\ y=1+t\\\\ z=-2t\\end{array} \\right.\\)<br>",
-    "\\(\\left\\{ \\begin{array}{c}x=2+3t\\\\ y=-1+t\\\\ z=-2t\\end{array} \\right.\\)<br>",
-    "\\(\\left\\{ \\begin{array}{c}x=3+2t\\\\ y=1-t\\\\ z=-2t\\end{array} \\right.\\)<br>",
-    "\\(\\left\\{ \\begin{array}{c}x=2+3t\\\\ y=-1+t\\\\ z=2t\\end{array} \\right.\\)"
+    "\\(2\\cos 2x\\cos x\\)",
+    "\\(2\\sin 2x\\sin x\\)",
+    "\\(-2\\sin 2x\\sin x\\)",
+    "\\(2\\cos 2x\\sin x\\)"
    ]
   },
   {
    "id": 2,
-   "content": "Cho đường thẳng \\(d:\\left\\{ \\begin{array}{c}x=-1+2t\\\\ y=3-t\\\\ z=1+2t\\end{array} \\right.\\). Điểm nào sau đây thuộc \\(d\\)?",
+   "content": "Cho dãy số \\(\\left( {u}_{n} \\right)\\) với \\({u}_{n}=3n-2\\). Số \\(34\\) là số hạng thứ bao nhiêu của dãy?",
    "solution": "",
    "options": [
-    "\\(\\left( 3;1;4 \\right)\\)",
-    "\\(\\left( -1;3;2 \\right)\\)",
-    "\\(\\left( 5;-1;5 \\right)\\)",
-    "\\(\\left( 3;1;5 \\right)\\)"
+    "\\(10\\)",
+    "\\(11\\)",
+    "\\(13\\)",
+    "\\(12\\)"
    ]
   },
   {
    "id": 3,
-   "content": "Cho đường thẳng \\(d:\\dfrac{x+2}{4}=\\dfrac{y-1}{-3}=\\dfrac{z+5}{2}\\). Một vectơ chỉ phương của \\(d\\) là",
+   "content": "Cho cấp số nhân \\(\\left( {u}_{n} \\right)\\) có \\({u}_{1}=\\dfrac{1}{2}\\) và công bội \\(q=2\\). Số hạng \\({u}_{7}\\) bằng",
    "solution": "",
    "options": [
-    "\\(\\left( 4;-3;2 \\right)\\)",
-    "\\(\\left( -2;1;-5 \\right)\\)",
-    "\\(\\left( 4;3;2 \\right)\\)",
-    "\\(\\left( 2;-1;5 \\right)\\)"
+    "\\(64\\)",
+    "\\(32\\)",
+    "\\(16\\)",
+    "\\(128\\)"
    ]
   },
   {
    "id": 4,
-   "content": "Cho hai điểm \\(A\\left( 2;-1;3 \\right)\\) và \\(B\\left( 4;1;2 \\right)\\). Phương trình chính tắc của đường thẳng \\(AB\\) là",
+   "content": "Thời gian chạy bộ mỗi ngày (đơn vị: phút) của \\(30\\) người được thống kê trong bảng sau:<br><table class=\"tbl\"><tr><td>Thời gian (phút)</td><td>\\([0;3)\\)</td><td>\\([3;6)\\)</td><td>\\([6;9)\\)</td><td>\\([9;12)\\)</td><td>\\([12;15)\\)</td></tr><tr><td>Số người</td><td>\\(4\\)</td><td>\\(9\\)</td><td>\\(11\\)</td><td>\\(4\\)</td><td>\\(2\\)</td></tr></table><br>Nhóm chứa trung vị của mẫu số liệu là",
    "solution": "",
    "options": [
-    "\\(\\dfrac{x-2}{2}=\\dfrac{y+1}{2}=\\dfrac{z-3}{1}\\)<br>",
-    "\\(\\dfrac{x-2}{4}=\\dfrac{y+1}{1}=\\dfrac{z-3}{2}\\)<br>",
-    "\\(\\dfrac{x-2}{2}=\\dfrac{y+1}{2}=\\dfrac{z-3}{-1}\\)<br>",
-    "\\(\\dfrac{x-4}{2}=\\dfrac{y-1}{2}=\\dfrac{z-2}{1}\\)"
+    "\\([0;3)\\)",
+    "\\([3;6)\\)",
+    "\\([6;9)\\)",
+    "\\([9;12)\\)"
    ]
   },
   {
    "id": 5,
-   "content": "Cho đường thẳng \\(d:\\left\\{ \\begin{array}{c}x=1+2t\\\\ y=2+t\\\\ z=2t\\end{array} \\right.\\) và điểm \\(M\\left( -1;-1;2 \\right)\\). Khoảng cách từ \\(M\\) đến \\(d\\) bằng",
+   "content": "Cho hình chóp \\(S.ABC\\). Cặp đường thẳng nào sau đây chéo nhau?<br><img class=\"fig\" src=\"k12_de12/img/image1.png\" alt=\"Hình vẽ\">",
    "solution": "",
    "options": [
-    "\\(12\\)",
-    "\\(\\sqrt{17}\\)",
-    "\\(4\\)",
-    "\\(\\dfrac{4}{3}\\)"
+    "\\(SA\\) và \\(AB\\)",
+    "\\(SB\\) và \\(SC\\)",
+    "\\(SA\\) và \\(BC\\)",
+    "\\(AC\\) và \\(BC\\)"
    ]
   },
   {
    "id": 6,
-   "content": "Cho hai đường thẳng \\(d_{1}:\\left\\{ \\begin{array}{c}x=2+t\\\\ y=-1+t\\\\ z=3-2t\\end{array} \\right.\\) và \\(d_{2}:\\left\\{ \\begin{array}{c}x=1+2s\\\\ y=1-s\\\\ z=s\\end{array} \\right.\\). Giao điểm của \\(d_{1}\\) và \\(d_{2}\\) là",
+   "content": "Cho hình chóp \\(S.ABCD\\) có đáy \\(ABCD\\) là hình bình hành. Gọi \\(M\\), \\(N\\) lần lượt là trung điểm của \\(SA\\), \\(SC\\). Đường thẳng \\(MN\\) song song với mặt phẳng nào sau đây?<br><img class=\"fig\" src=\"k12_de12/img/image2.png\" alt=\"Hình vẽ\">",
    "solution": "",
    "options": [
-    "\\(\\left( 3;0;1 \\right)\\)",
-    "\\(\\left( 2;-1;3 \\right)\\)",
-    "\\(\\left( 4;1;-1 \\right)\\)",
-    "\\(\\left( 1;1;0 \\right)\\)"
+    "\\(\\left( ABCD \\right)\\)",
+    "\\(\\left( SAB \\right)\\)",
+    "\\(\\left( SBC \\right)\\)",
+    "\\(\\left( SCD \\right)\\)"
    ]
   },
   {
    "id": 7,
-   "content": "Cho hai đường thẳng \\(d_{1}:\\dfrac{x-2}{1}=\\dfrac{y+1}{2}=\\dfrac{z-1}{2}\\) và \\(d_{2}:\\left\\{ \\begin{array}{c}x=5+2s\\\\ y=-1+4s\\\\ z=4+4s\\end{array} \\right.\\). Khoảng cách giữa \\(d_{1}\\) và \\(d_{2}\\) bằng",
+   "content": "Cho ba mặt phẳng phân biệt \\(\\left( P \\right)\\), \\(\\left( Q \\right)\\), \\(\\left( R \\right)\\) thỏa mãn \\(\\left( P \\right)\\parallel \\left( Q \\right)\\) và \\(\\left( Q \\right)\\parallel \\left( R \\right)\\). Khẳng định nào sau đây đúng?",
    "solution": "",
    "options": [
-    "\\(9\\)",
-    "\\(3\\sqrt{2}\\)",
-    "\\(1\\)",
-    "\\(3\\)"
+    "\\(\\left( P \\right)\\) cắt \\(\\left( R \\right)\\)",
+    "\\(\\left( P \\right)\\parallel \\left( R \\right)\\)",
+    "\\(\\left( P \\right)\\) trùng với \\(\\left( R \\right)\\)",
+    "\\(\\left( P \\right)\\) và \\(\\left( R \\right)\\) có thể cắt nhau"
    ]
   },
   {
    "id": 8,
-   "content": "Cho đường thẳng \\(d:\\left\\{ \\begin{array}{c}x=2t\\\\ y=1+2t\\\\ z=2-t\\end{array} \\right.\\) và điểm \\(M\\left( 3;1;-1 \\right)\\). Hình chiếu vuông góc của \\(M\\) trên \\(d\\) là điểm",
+   "content": "Cho ba điểm \\(A\\), \\(B\\), \\(C\\) thẳng hàng, \\(B\\) nằm giữa \\(A\\) và \\(C\\) và \\(AB=2BC\\). Qua một phép chiếu song song (phương chiếu không song song với đường thẳng \\(AB\\)), \\(A\\), \\(B\\), \\(C\\) có ảnh lần lượt là \\(A'\\), \\(B'\\), \\(C'\\). Khẳng định nào sau đây đúng?",
    "solution": "",
    "options": [
-    "\\(\\left( 0;1;2 \\right)\\)",
-    "\\(\\left( 2;3;1 \\right)\\)",
-    "\\(\\left( 4;5;0 \\right)\\)",
-    "\\(\\left( 3;1;-1 \\right)\\)"
+    "\\(A'B'=B'C'\\)",
+    "\\(A'B'=\\dfrac{1}{2}B'C'\\)",
+    "\\(A'B'=3B'C'\\)",
+    "\\(A'B'=2B'C'\\)"
    ]
   },
   {
    "id": 9,
-   "content": "Khoảng cách từ điểm \\(A\\left( 5;2;-3 \\right)\\) đến mặt phẳng \\(\\left( P \\right):x+2y-2z-6=0\\) bằng",
+   "content": "Giá trị của \\(\\lim \\left( \\sqrt{{n}^{2}+n}-n \\right)\\) bằng",
    "solution": "",
    "options": [
-    "\\(3\\)",
-    "\\(9\\)",
-    "\\(27\\)",
-    "\\(1\\)"
+    "\\(0\\)",
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(1\\)",
+    "\\(2\\)"
    ]
   },
   {
    "id": 10,
-   "content": "Cho mặt phẳng \\(\\left( P \\right):x+2y-2z-6=0\\) và đường thẳng \\(d:\\left\\{ \\begin{array}{c}x=2+2t\\\\ y=2\\\\ z=-3+t\\end{array} \\right.\\). Biết \\(d\\) song song với \\(\\left( P \\right)\\), khoảng cách giữa \\(d\\) và \\(\\left( P \\right)\\) bằng",
+   "content": "Giá trị của \\(\\lim\\limits_{x\\to -1}\\dfrac{{x}^{2}-1}{x+1}\\) bằng",
    "solution": "",
    "options": [
-    "\\(6\\)",
-    "\\(\\dfrac{2}{3}\\)",
+    "\\(-2\\)",
     "\\(2\\)",
-    "\\(4\\)"
+    "\\(0\\)",
+    "\\(-1\\)"
    ]
   },
   {
    "id": 11,
-   "content": "Cho mặt phẳng \\(\\left( P \\right):x+2y-2z-6=0\\) và đường thẳng \\(d:\\left\\{ \\begin{array}{c}x=1+3s\\\\ y=-2+2s\\\\ z=1-2s\\end{array} \\right.\\). Giao điểm của \\(d\\) và \\(\\left( P \\right)\\) là",
+   "content": "Giá trị của \\(\\lim\\limits_{x\\to -{2}^{+}}\\dfrac{x-1}{x+2}\\) bằng",
    "solution": "",
    "options": [
-    "\\(\\left( 1;-2;1 \\right)\\)",
-    "\\(\\left( 4;0;-1 \\right)\\)",
-    "\\(\\left( 7;2;-3 \\right)\\)",
-    "\\(\\left( -2;-4;3 \\right)\\)"
+    "\\(+\\infty\\)",
+    "\\(0\\)",
+    "\\(-\\infty\\)",
+    "\\(-3\\)"
    ]
   },
   {
    "id": 12,
-   "content": "Cho hai mặt phẳng song song \\(\\left( P \\right):x+2y-2z-6=0\\) và \\(\\left( Q \\right):2x+4y-4z+9=0\\). Khoảng cách giữa \\(\\left( P \\right)\\) và \\(\\left( Q \\right)\\) bằng",
+   "content": "Cho hàm số \\(f\\left( x \\right)=\\left\\{ \\begin{matrix}{x}^{2}+ax &amp; \\text{khi }x&lt;1 \\\\ 3x-1 &amp; \\text{khi }x\\ge 1\\end{matrix} \\right.\\). Giá trị của \\(a\\) để hàm số liên tục tại \\(x=1\\) là",
    "solution": "",
    "options": [
-    "\\(\\dfrac{5}{2}\\)",
-    "\\(5\\)",
-    "\\(7\\)",
-    "\\(\\dfrac{7}{2}\\)"
+    "\\(a=2\\)",
+    "\\(a=0\\)",
+    "\\(a=-1\\)",
+    "\\(a=1\\)"
    ]
   }
  ],
  "part2": [
   {
    "id": 1,
-   "content": "Cho đường thẳng \\(d:\\left\\{ \\begin{array}{c}x=1+2t\\\\ y=-2+2t\\\\ z=3-t\\end{array} \\right.\\) và điểm \\(A\\left( 4;-2;0 \\right)\\).",
+   "content": "Một chiếc phao nhỏ nhấp nhô trên mặt nước. Độ cao \\(y\\) (cm) của phao so với mực nước yên lặng tại thời điểm \\(t\\) giây (\\(t\\ge 0\\)) được cho bởi \\(y\\left( t \\right)=20\\cos \\left( \\pi t-\\dfrac{\\pi }{3} \\right)\\). Đồ thị của \\(y\\left( t \\right)\\) trên \\(\\left[ 0;3 \\right]\\) như hình dưới.<br><img class=\"fig\" src=\"k12_de12/img/image3.png\" alt=\"Hình vẽ\">",
    "solution": "",
    "items": [
     {
      "key": "a",
-     "text": "Một vectơ chỉ phương của \\(d\\) là \\(\\vec{u}=\\left( 2;2;-1 \\right)\\)."
+     "text": "Tại thời điểm \\(t=0\\), phao ở độ cao \\(10\\) cm."
     },
     {
      "key": "b",
-     "text": "Hình chiếu vuông góc của \\(A\\) trên \\(d\\) là điểm \\(P\\left( 1;-2;3 \\right)\\)."
+     "text": "Phao dao động giữa độ cao \\(-20\\) cm và \\(40\\) cm."
     },
     {
      "key": "c",
-     "text": "Khoảng cách từ \\(A\\) đến \\(d\\) bằng \\(3\\sqrt{2}\\)."
+     "text": "Trong mỗi chu kì, thời gian phao ở độ cao trên \\(10\\) cm là \\(1\\) giây."
     },
     {
      "key": "d",
-     "text": "Có đúng hai điểm \\(M\\) thuộc \\(d\\) sao cho \\(AM=3\\sqrt{2}\\)."
+     "text": "Với \\(t\\ge 0\\), phao đi qua mực nước yên lặng (\\(y=0\\)) lần thứ ba vào thời điểm \\(t=\\dfrac{17}{6}\\) giây."
     }
    ]
   },
   {
    "id": 2,
-   "content": "Hai máy bay không người lái \\(A\\) và \\(B\\) cùng xuất phát tại thời điểm \\(t=0\\) (phút) và bay thẳng đều. Trong hệ trục \\(Oxyz\\) (đơn vị trên mỗi trục là km, \\(Oxy\\) là mặt đất), máy bay \\(A\\) xuất phát từ \\(A_{0}\\left( 0;0;8 \\right)\\) với vận tốc \\(\\vec{v}_{A}=\\left( 1;2;0 \\right)\\) km/phút; máy bay \\(B\\) xuất phát từ \\(B_{0}\\left( 0;-6;2 \\right)\\) với vận tốc \\(\\vec{v}_{B}=\\left( 3;3;2 \\right)\\) km/phút. Gọi \\(A_{t}\\), \\(B_{t}\\) là vị trí của hai máy bay tại thời điểm \\(t\\) (hình vẽ).<br><img class=\"fig\" src=\"k12_de12/img/image167.png\" alt=\"Hình vẽ\">",
+   "content": "Cho lăng trụ tam giác \\(ABC.A'B'C'\\). Gọi \\(M\\), \\(M'\\) lần lượt là trung điểm của \\(BC\\), \\(B'C'\\); \\(G\\), \\(G'\\) lần lượt là trọng tâm các tam giác \\(ABC\\), \\(A'B'C'\\).<br><img class=\"fig\" src=\"k12_de12/img/image4.png\" alt=\"Hình vẽ\">",
    "solution": "",
    "items": [
     {
      "key": "a",
-     "text": "Đường bay của máy bay \\(A\\) có phương trình tham số \\(\\left\\{ \\begin{array}{c}x=t\\\\ y=2t\\\\ z=8\\end{array} \\right.\\)."
+     "text": "\\(MM'\\parallel AA'\\)."
     },
     {
      "key": "b",
-     "text": "Tại thời điểm \\(t=2\\) phút, máy bay \\(B\\) ở vị trí \\(\\left( 6;0;6 \\right)\\)."
+     "text": "\\(AM\\parallel B'C'\\)."
     },
     {
      "key": "c",
-     "text": "Khoảng cách giữa hai máy bay tại thời điểm xuất phát là \\(6\\) km."
+     "text": "\\(MM'\\parallel \\left( ACC'A' \\right)\\)."
     },
     {
      "key": "d",
-     "text": "Khoảng cách nhỏ nhất giữa hai máy bay trong suốt chuyến bay bằng khoảng cách giữa hai đường thẳng chứa đường bay của chúng, tức là \\(\\dfrac{30}{\\sqrt{29}}\\) km."
+     "text": "\\(GG'\\parallel AA'\\) và \\(GG'=AA'\\)."
     }
    ]
   },
   {
    "id": 3,
-   "content": "Một radar đặt tại \\(M\\left( 5;-3;5 \\right)\\) phát hiện được mọi mục tiêu cách \\(M\\) không quá \\(R=5\\) km. Một máy bay bay thẳng đều trên đường thẳng \\(d:\\left\\{ \\begin{array}{c}x=1+2t\\\\ y=-2+t\\\\ z=4+2t\\end{array} \\right.\\) với vận tốc \\(3\\) km/phút (\\(t\\) tính bằng phút, hệ trục \\(Oxyz\\) có đơn vị km), xem hình vẽ.<br><img class=\"fig\" src=\"k12_de12/img/image183.png\" alt=\"Hình vẽ\">",
+   "content": "Cho hình hộp \\(ABCD.A'B'C'D'\\). Gọi \\(O\\), \\(O'\\) lần lượt là tâm của hai hình bình hành \\(ABCD\\) và \\(A'B'C'D'\\).<br><img class=\"fig\" src=\"k12_de12/img/image5.png\" alt=\"Hình vẽ\">",
    "solution": "",
    "items": [
     {
      "key": "a",
-     "text": "Vectơ \\(\\vec{u}=\\left( 2;1;2 \\right)\\) là một vectơ chỉ phương của \\(d\\)."
+     "text": "\\(AO'\\parallel C'O\\)."
     },
     {
      "key": "b",
-     "text": "Radar \\(M\\) nằm trên đường bay \\(d\\)."
+     "text": "\\(DO'\\parallel B'O\\)."
     },
     {
      "key": "c",
-     "text": "Khoảng cách từ radar \\(M\\) đến đường bay \\(d\\) bằng \\(3\\) km."
+     "text": "Hai đường thẳng \\(AO'\\) và \\(C'O\\) cắt nhau."
     },
     {
      "key": "d",
-     "text": "Máy bay nằm trong vùng phát hiện của radar trong \\(120\\) giây."
+     "text": "Đường thẳng \\(C'O\\) cắt đường thẳng \\(AA'\\) tại \\(K\\) và \\(A\\) là trung điểm của \\(KA'\\)."
     }
    ]
   },
   {
    "id": 4,
-   "content": "Một nhà thi đấu có mặt sàn nghiêng nằm trên mặt phẳng \\(\\left( P \\right):2x-2y+z+1=0\\) (hệ trục \\(Oxyz\\), đơn vị mét). Một camera chạy dọc đường ray thẳng \\(d:\\left\\{ \\begin{array}{c}x=t\\\\ y=t\\\\ z=8\\end{array} \\right.\\) phía trên sàn. Điểm \\(A\\left( -1;3;7 \\right)\\) là vị trí của một vận động viên (hình vẽ).<br><img class=\"fig\" src=\"k12_de12/img/image211.png\" alt=\"Hình vẽ\">",
+   "content": "Cho hình chóp \\(S.ABCD\\) có đáy \\(ABCD\\) là hình bình hành. Điểm \\(M\\) thuộc cạnh \\(AD\\) sao cho \\(AM=\\dfrac{1}{3}AD\\). Mặt phẳng \\(\\left( \\alpha \\right)\\) đi qua \\(M\\) và song song với mặt phẳng \\(\\left( SCD \\right)\\) cắt các cạnh \\(BC\\), \\(SB\\), \\(SA\\) lần lượt tại \\(P\\), \\(R\\), \\(Q\\).<br><img class=\"fig\" src=\"k12_de12/img/image6.png\" alt=\"Hình vẽ\">",
    "solution": "",
    "items": [
     {
      "key": "a",
-     "text": "Vectơ \\(\\vec{n}=\\left( 2;2;1 \\right)\\) là một vectơ pháp tuyến của \\(\\left( P \\right)\\)."
+     "text": "\\(MP\\parallel AB\\)."
     },
     {
      "key": "b",
-     "text": "Đường ray \\(d\\) song song với mặt phẳng \\(\\left( P \\right)\\)."
+     "text": "\\(AQ=\\dfrac{2}{3}AS\\)."
     },
     {
      "key": "c",
-     "text": "Khoảng cách từ đường ray \\(d\\) đến sàn \\(\\left( P \\right)\\) bằng \\(3\\) m."
+     "text": "\\(QR\\parallel AB\\)."
     },
     {
      "key": "d",
-     "text": "Điểm của đường ray gần \\(A\\) nhất là \\(\\left( 0;0;8 \\right)\\)."
+     "text": "\\(QR=\\dfrac{2}{3}AB\\)."
     }
    ]
   }
@@ -230,39 +230,39 @@ window.EXAM_DATA = {
  "part3": [
   {
    "id": 1,
-   "content": "Cho hai điểm \\(A\\left( 3;-1;2 \\right)\\), \\(B\\left( 1;-1;0 \\right)\\) và đường thẳng \\(d_{m}:\\left\\{ \\begin{array}{c}x=1+mt\\\\ y=-1+t\\\\ z=2t\\end{array} \\right.\\) (\\(m\\) là tham số). Tính tổng các giá trị của \\(m\\) để khoảng cách từ \\(A\\) đến \\(d_{m}\\) bằng \\(\\sqrt{2}\\).",
+   "content": "Số trang sách mỗi tuần đọc được của \\(40\\) học sinh được thống kê trong bảng sau. Tứ phân vị thứ nhất \\({Q}_{1}\\) của mẫu số liệu ghép nhóm này bằng bao nhiêu trang?<br><table class=\"tbl\"><tr><td>Số trang</td><td>\\([0;4)\\)</td><td>\\([4;8)\\)</td><td>\\([8;12)\\)</td><td>\\([12;16)\\)</td><td>\\([16;20)\\)</td></tr><tr><td>Số học sinh</td><td>\\(4\\)</td><td>\\(12\\)</td><td>\\(13\\)</td><td>\\(8\\)</td><td>\\(3\\)</td></tr></table>",
    "solution": ""
   },
   {
    "id": 2,
-   "content": "Một phân xưởng có dạng hình hộp chữ nhật \\(ABCD.A'B'C'D'\\) với \\(AB=12\\) m, \\(AD=6\\) m, \\(AA'=6\\) m. Ống dẫn khí đặt dọc theo đường chéo \\(AC\\) của sàn, ống cấp nước đặt dọc theo đường chéo \\(A'B\\) của bức tường phía trước (hình vẽ). Thợ cần hàn một đoạn ống nối \\(MN\\) ngắn nhất, với \\(M\\) nằm trên ống dẫn khí và \\(N\\) nằm trên ống cấp nước. Tính độ dài đoạn ống nối đó (đơn vị mét).<br><img class=\"fig\" src=\"k12_de12/img/image251.png\" alt=\"Hình vẽ\">",
+   "content": "Tính \\(\\lim\\limits_{x\\to 2}\\dfrac{{x}^{2}-4}{\\sqrt{x+7}-3}\\).",
    "solution": ""
   },
   {
    "id": 3,
-   "content": "Một tia laser phát ra từ nguồn \\(A\\left( 3;4;-2 \\right)\\), phản xạ trên một mặt gương phẳng \\(\\left( P \\right):x+2y-2z-6=0\\) tại điểm \\(M\\) rồi tới cảm biến \\(B\\left( 1;6;2 \\right)\\) (hình vẽ; hệ trục \\(Oxyz\\) có đơn vị \\(20\\) cm). Tính giá trị nhỏ nhất của độ dài đường đi \\(AM+MB\\) của tia sáng (đơn vị cm).<br><img class=\"fig\" src=\"k12_de12/img/image267.png\" alt=\"Hình vẽ\">",
+   "content": "Một nhà máy năm đầu tiên sản xuất \\(10\\) nghìn sản phẩm; mỗi năm sau sản xuất nhiều hơn năm liền trước \\(2\\) nghìn sản phẩm. Hỏi sau bao nhiêu năm thì tổng sản lượng đạt \\(682\\) nghìn sản phẩm?",
    "solution": ""
   },
   {
    "id": 4,
-   "content": "Một căn phòng có hai bức tường vuông góc nhau nằm trên hai mặt phẳng \\(\\left( P \\right):x+2y-2z-6=0\\) và \\(\\left( Q \\right):2x+y+2z+6=0\\) (hệ trục \\(Oxyz\\), đơn vị mét). Một camera \\(M\\) chuyển động trên đường ray thẳng \\(d:\\left\\{ \\begin{array}{c}x=1+t\\\\ y=1+t\\\\ z=3+t\\end{array} \\right.\\) (hình vẽ). Tìm giá trị nhỏ nhất (đơn vị mét) của tổng khoảng cách từ \\(M\\) đến hai bức tường.<br><img class=\"fig\" src=\"k12_de12/img/image282.png\" alt=\"Hình vẽ\">",
+   "content": "Bốn mặt phẳng song song \\(\\left( {\\alpha }_{1} \\right)\\), \\(\\left( {\\alpha }_{2} \\right)\\), \\(\\left( {\\alpha }_{3} \\right)\\), \\(\\left( {\\alpha }_{4} \\right)\\) cắt đường thẳng \\(d\\) lần lượt tại \\({A}_{1}\\), \\({A}_{2}\\), \\({A}_{3}\\), \\({A}_{4}\\) và cắt đường thẳng \\(d'\\) lần lượt tại \\({B}_{1}\\), \\({B}_{2}\\), \\({B}_{3}\\), \\({B}_{4}\\) (xem hình). Biết \\({A}_{1}{A}_{2}=2\\), \\({A}_{2}{A}_{3}=5\\), \\({A}_{3}{A}_{4}=3\\) và \\({B}_{1}{B}_{4}=40\\). Tính độ dài \\({B}_{2}{B}_{3}\\).<br><img class=\"fig\" src=\"k12_de12/img/image7.png\" alt=\"Hình vẽ\">",
    "solution": ""
   },
   {
    "id": 5,
-   "content": "Một đường cáp quang thẳng \\(d:\\left\\{ \\begin{array}{c}x=1+2t\\\\ y=2t\\\\ z=2+t\\end{array} \\right.\\) (đơn vị km) đi qua vùng có hai trạm thu phát \\(A\\left( 0;0;1 \\right)\\) và \\(B\\left( 2;4;1 \\right)\\). Cần đặt một trạm trung chuyển \\(M\\) trên đường cáp \\(d\\). Mức nhiễu tổng hợp được ước lượng bởi \\(N=MA^{2}+MB^{2}\\) (đơn vị km²). Tìm giá trị nhỏ nhất của \\(N\\).",
+   "content": "Một con lắc dao động tắt dần: lần dao động thứ nhất con lắc đi được quãng đường \\(40\\) cm, mỗi lần dao động sau quãng đường đi được bằng \\(60\\%\\) quãng đường của lần liền trước. Giả sử con lắc dao động vô hạn lần, tổng quãng đường (đơn vị: cm) con lắc đi được cho đến khi dừng hẳn là bao nhiêu?",
    "solution": ""
   },
   {
    "id": 6,
-   "content": "Một đường ống dẫn nước chính là đường thẳng \\(d:\\left\\{ \\begin{array}{c}x=2t\\\\ y=2+t\\\\ z=-1+2t\\end{array} \\right.\\) trong hệ trục \\(Oxyz\\) có đơn vị \\(50\\) m. Hai bồn chứa đặt tại \\(A\\left( 2;0;-2 \\right)\\) và \\(B\\left( 4;10;9 \\right)\\). Từ một điểm \\(M\\) trên \\(d\\), người ta nối hai ống nhánh thẳng \\(MA\\) và \\(MB\\) tới hai bồn (hình vẽ). Tính tổng chiều dài ngắn nhất của hai ống nhánh (đơn vị mét).<br><img class=\"fig\" src=\"k12_de12/img/image316.png\" alt=\"Hình vẽ\">",
+   "content": "Đặt \\({P}_{n}=\\left( 1-\\dfrac{2}{2\\cdot 3} \\right)\\left( 1-\\dfrac{2}{3\\cdot 4} \\right)\\cdots \\left( 1-\\dfrac{2}{n\\left( n+1 \\right)} \\right)\\) với \\(n\\ge 2\\). Tính \\(\\lim {P}_{n}\\) (làm tròn đến hàng phần trăm).",
    "solution": ""
   }
  ],
  "title": "ĐỀ THI TOÁN KHỐI 12 - SỐ 12",
  "subtitle": "Chương trình GDPT 2018 - Thời gian: 90 phút",
  "durationMinutes": 90,
- "unlockSolutionScore": 6.0,
+ "unlockSolutionScore": 6.5,
  "formatVersion": 2,
  "secure": true
 };
